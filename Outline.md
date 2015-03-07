@@ -8,7 +8,7 @@
 * Buildings = ginger bread
 * Rocks=candy rocks
 * Clouds= cotton candy
-* Mountains= hershey kisses
+* Mountains= muffin top
 * Snow = marshmallow/frosting
 
 ##Characters:

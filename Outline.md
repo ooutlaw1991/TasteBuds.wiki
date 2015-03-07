@@ -13,27 +13,27 @@
 
 ##Characters:
 ###Protagonists
-* Jaw Crusher = Jawbreaker (slow/powerful/high defense)
+* Jaw Crusher = Jawbreaker (slow/powerful/high defense)  
 ** Abilities: Roll over enemies, punch, grapple, headbutt, throw, turn into ball to detract attacks
-* Chocky = Chocolate Bar (fast/powerful/low defense)
-** Abilities: punch/power punch, kick/power kick, dodge 
-*Squish Bear = Gummy Bear(Average speed/powerful/low defense)
-**Abilities: Transformation, punch, kick, big fist punch, gummy smash
-*Magic Bean = Jelly Bean(hard to catch/low attacks/low defense)
-**Abilities: Range attacks, group attacks, teleport, punch/kick (rarely used as a range hero)
+* Chocky = Chocolate Bar (fast/powerful/low defense)  
+**Abilities: punch/power punch, kick/power kick, dodge 
+* Squish Bear = Gummy Bear(Average speed/powerful/low defense)  
+** Abilities: Transformation, punch, kick, big fist punch, gummy smash
+* Magic Bean = Jelly Bean(hard to catch/low attacks/low defense)  
+** Abilities: Range attacks, group attacks, teleport, punch/kick (rarely used as a range hero)
 
 ###Antagonists
-* Grim Cracker = Graham Cracker
+* Grim Cracker = Graham Cracker  
 ** The main antagonist who wants to combine himself with marshmallow and chocolate to reach his full power and take down The Taste Buds so that he call conquer Sweet-a-Sphere
-* Cookie Munchsters = Cookies
+* Cookie Munchsters = Cookies  
 ** These are the Grim Cracker's minions.
-* Chip Munchsters = Chocolate Chips
+* Chip Munchsters = Chocolate Chips  
 ** These are also Grim Cracker’s minions.
 
 ###Other Characters:
-* Marsha = Marshmallow
+* Marsha = Marshmallow  
 ** Chocky’s wife who is being pursued by the Grim Cracker for his evil goals.
-* Chocky Jr. = Piece of chocolate
+* Chocky Jr. = Piece of chocolate  
 ** Chocky’s son who is being pursued by the Grim Cracker for his evil goals.
 
 ##Items
